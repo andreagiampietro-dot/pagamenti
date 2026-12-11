@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="it"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f3a5f"><title>CSC Ray Incassi</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f3f5f8;color:#1b2430;font-size:16px}
+header{background:#1f3a5f;color:#fff;padding:14px 16px;position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px}
+header b{font-size:18px;flex:1}header button{background:transparent;border:1px solid #fff6;color:#fff;padding:6px 10px;border-radius:8px;font-size:14px}
+main{padding:14px;max-width:640px;margin:0 auto}
+.card{background:#fff;border-radius:12px;padding:14px;margin-bottom:12px;box-shadow:0 1px 3px #0001}
+.big{display:block;width:100%;padding:16px;font-size:18px;border:0;border-radius:12px;background:#2f6fb2;color:#fff;font-weight:600;margin-bottom:10px}
+.big.sec{background:#fff;color:#1f3a5f;border:2px solid #1f3a5f}.big.ok{background:#2e8b57}.big:disabled{opacity:.5}
+label{display:block;font-size:13px;color:#555;margin:10px 0 4px;font-weight:600}
+input,select,textarea{width:100%;padding:12px;font-size:16px;border:1px solid #c8d0da;border-radius:10px;background:#fff}
+.row{display:flex;gap:8px}.row>*{flex:1}
+.list .it{display:flex;align-items:center;gap:10px;padding:10px 4px;border-bottom:1px solid #eef1f4}
+.list .it:last-child{border-bottom:0}.it .n{font-weight:700;color:#1f3a5f;min-width:54px}.it .d{flex:1}.it small{color:#667;display:block}
+.it .e{font-weight:600}.pill{font-size:11px;padding:2px 7px;border-radius:9px;background:#fde7c2;color:#8a5a00;margin-left:4px}
+.pill.ann{background:#f9d0d0;color:#a00}
+.soci .s{padding:12px;border-bottom:1px solid #eef1f4;display:flex;justify-content:space-between;align-items:center}
+.soci .s.sel{background:#e3eefb;border-radius:8px}.soci{max-height:260px;overflow:auto;border:1px solid #e1e6ec;border-radius:10px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{padding:9px 12px;border-radius:18px;border:1px solid #c8d0da;background:#fff;font-size:15px}
+.chips button.on{background:#1f3a5f;color:#fff;border-color:#1f3a5f}
+.warn{background:#fff4d6;border:1px solid #f0d58a;padding:10px;border-radius:10px;font-size:14px;margin:8px 0}
+.muted{color:#667;font-size:14px}h2{font-size:17px;margin:0 0 8px;color:#1f3a5f}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:10px 16px;border-radius:10px;display:none;z-index:9;max-width:90%}
+.link{background:none;border:0;color:#2f6fb2;padding:4px;font-size:14px;text-decoration:underline}
+</style></head>
+<body><header><b>C.S.C. Ray – Incassi</b><button id="bAnno"></button></header><main id="app"></main><div id="toast"></div>
+<input type="file" id="fileIn" style="display:none">
+<script src="lettere.js"></script><script src="jspdf.umd.min.js"></script><script src="app.js"></script>
+</body></html>
